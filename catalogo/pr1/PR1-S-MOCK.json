@@ -1,0 +1,40 @@
+{
+ "version": "ssii-estacion/1",
+ "id": "PR1-S-01-SIMPLE",
+ "metadatos": {
+  "perfil": "S",
+  "estilo": "diafana",
+  "semilla": 1,
+  "celdas_transitables": 20,
+  "curso": "2026-27"
+ },
+ "estacion": {
+  "niveles": 1,
+  "filas": 6,
+  "columnas": 7,
+  "rejillas": [
+   [
+    [0, 0, 0, 0, 0, 0, 0],
+    [0, 1, 1, 1, 1, 1, 0],
+    [0, 1, 2, 2, 2, 1, 0],
+    [0, 1, 2, 2, 2, 1, 0],
+    [0, 1, 1, 1, 1, 1, 0],
+    [0, 0, 0, 0, 0, 0, 0]
+   ]
+  ],
+  "conexiones": []
+ },
+ "consulta": {
+  "tipo": "camino",
+  "origen": [
+   0,
+   1,
+   1
+  ],
+  "destino": [
+   0,
+   4,
+   5
+  ]
+ }
+}
